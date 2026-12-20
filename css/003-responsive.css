@@ -1,0 +1,18 @@
+/* Readability and responsive overlays */
+#sheet .feature,#sheet .feature p,#sheet .feat-committed,#sheet .feat-committed p,#sheet .choice-staging,#sheet .choice-staging p,#sheet .muted-sm{color:#30251d!important}
+#sheet .feature{background:#fffaf0;border-color:#a89a7f}
+#sheet .feature h3,#sheet .feature b{color:#2b2017}
+.v-rule,.v-note,.v-difference,.v-initiative,.v-race-choices{background:#f6eedb;color:#35291d;border:1px solid #c9b796;border-radius:10px;padding:12px;margin:12px 0;line-height:1.55}
+.v-warning{padding:10px;border:1px solid #a74836;color:#782b20;background:#fff2e5;border-radius:9px}
+.v-race-detail h3{margin:14px 0 4px;color:#292016}
+.v-race-detail p{line-height:1.65}
+.v-race-fallback{height:250px;display:grid;place-items:center;text-align:center;padding:20px;border:1px dashed #aa987b;border-radius:12px;background:#eee3ce;color:#594b39;font-style:italic}
+.v-race-choices select{max-width:100%}.v-race-choices .triple{margin:8px 0}
+.v-initiative label{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}.v-initiative input{width:90px}.v-initiative small,.v-small{display:block;color:#544639}
+.v-weapon-panel .v-note{margin:2px 0}.v-death-note{font-weight:600;color:#452c26}
+#vHelpBackdrop{position:fixed;inset:0;background:#17130eb8;z-index:999999;display:flex;align-items:center;justify-content:center;padding:14px}
+#vHelpBackdrop .v-help-card{position:relative;background:#fff8e9;color:#241e18;border:2px solid #806c50;border-radius:12px;box-shadow:0 12px 38px #0006;padding:46px 18px 22px;max-width:min(550px,100%);width:100%;max-height:min(85dvh,780px);overflow-y:auto;overflow-wrap:anywhere;line-height:1.55}
+.v-help-close{position:absolute;right:10px;top:8px}.help-content{max-width:calc(100vw - 30px)!important}
+#sheet .tab-page[data-tab="hero"] #extRacePanel{width:100%}
+#sheet .tab-page[data-tab="growth"] .v-feat-select{width:100%;min-height:44px}
+@media(max-width:700px){#vHelpBackdrop{align-items:flex-end;padding:0}#vHelpBackdrop .v-help-card{border-radius:18px 18px 0 0;max-height:82dvh;width:100%;max-width:100%;padding-bottom:max(20px,env(safe-area-inset-bottom))}}

@@ -1,0 +1,10 @@
+
+    #sheet #extRacePanel .v50-portrait-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;width:100%;}
+    #sheet #extRacePanel .v50-portrait-cell {min-width:0;max-width:100%;text-align:center;}
+    #sheet #extRacePanel .v50-portrait,
+    #sheet #extRacePanel .ext-arts .ext-art,
+    #sheet #extRacePanel .v46-race-art .ext-art,
+    #sheet #extRacePanel .v49-art-pair .ext-art {width:100%!important;height:auto!important;aspect-ratio:auto!important;max-height:420px!important;object-fit:contain!important;object-position:center center!important;display:block;}
+    #sheet #extRacePanel .v50-portrait-cell p {margin:5px 0 0;}
+    @media(max-width:600px){#sheet #extRacePanel .v50-portrait-pair{gap:7px}#sheet #extRacePanel .v50-portrait {max-height:310px!important;}}
+  

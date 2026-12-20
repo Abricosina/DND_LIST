@@ -1,0 +1,13 @@
+
+#miAttackTable .mi-weapon-table tbody tr.mi-bonus-row,
+#miAttackTable .mi-weapon-table tbody tr.mi-bonus-row td,
+#miAttackTable .mi-weapon-table tbody tr.mi-bonus-row td * {
+ font-family:Georgia,"Times New Roman",serif!important;
+ font-size:13px!important;font-weight:400!important;font-style:normal!important;
+ line-height:1.55!important;letter-spacing:normal!important;
+ text-transform:none!important;overflow-wrap:anywhere;white-space:normal;
+}
+#miAttackTable .mi-weapon-table tbody tr.mi-bonus-row td {color:#553d2a!important;background:#f8eedc!important;}
+#miAttackTable .mi-weapon-table tbody tr:not(.mi-bonus-row) td {font-family:Georgia,"Times New Roman",serif;}
+#miAttackTable .v35-offhand-label{font:normal 12px Georgia,"Times New Roman",serif;color:#69523a;}
+@media (max-width:700px){#miAttackTable .mi-weapon-table tbody tr.mi-bonus-row td {font-size:12px!important;}}

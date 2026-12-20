@@ -1,0 +1,7 @@
+
+/* Preserve v38 controls and panel proportions, including the 2014 mobile modal design. */
+#extRacePanel .v46-race-art {display:grid;place-items:center;margin:10px auto;max-width:355px;}
+#extRacePanel .v46-race-art img {width:100%;height:auto;max-height:420px;object-fit:contain;object-position:center;cursor:zoom-in;}
+#extRacePanel .v40-race {margin-top:16px;min-width:0;}
+#extRacePanel .v40-race select {max-width:100%;}
+@media(max-width:700px){#extRacePanel .v46-race-art img{max-height:300px}}

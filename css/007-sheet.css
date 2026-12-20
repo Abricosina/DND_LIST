@@ -1,0 +1,18 @@
+
+/* v20 -- matching parchment cards for both creation feats */
+#sheet .v20-feat-start{background:#fbf5e9;border-color:#c8b08b;color:#382a1e}
+#sheet .v20-feat-card{margin:12px 0;padding:14px 16px;border:1px solid #c1a67d;border-radius:10px;background:#f7ecd8;color:#35271d}
+#sheet .v20-feat-card h3{margin:0 0 7px;font-size:1.04rem;color:#502d25}
+#sheet .v20-feat-card p{line-height:1.5}
+#sheet .v20-feat-card .feat-picker-line{margin:12px 0}
+#sheet .v20-feat-card .feat-picker-line label{display:block;color:#62482e;font-weight:650;margin-bottom:5px}
+#sheet .v20-feat-select{display:block;width:100%;max-width:100%;min-height:44px;background:#fff9ed!important;color:#38291e!important;border:1px solid #ad8d65!important;border-radius:8px!important;padding:9px 12px!important;font:inherit;box-shadow:none}
+#sheet .v20-feat-select:focus-visible{outline:2px solid #814f30;outline-offset:2px}
+#sheet .v20-feat-detail{padding:11px 12px;border:1px solid #b9a17c;border-left:4px solid #6f8060;border-radius:7px;background:#fff9ec;color:#30251d}
+#sheet .v20-feat-detail b{color:#402b22}
+#sheet .v20-feat-detail p{margin:6px 0}
+#sheet .v20-feat-warning{color:#8f2e21!important;font-weight:650;margin-top:8px}
+#sheet .v20-feat-card .choice-staging{background:#fff7e8;border:1px solid #c7ac82;border-radius:8px;padding:12px}
+#sheet .v20-feat-card .choice-staging button{min-height:40px}
+@media(max-width:600px){#sheet .v20-feat-card{padding:11px}#sheet .v20-feat-select{width:100%}}
+

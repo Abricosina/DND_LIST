@@ -1,0 +1,12 @@
+
+#sheet #extRacePanel#extRacePanel img.ext-art {
+ box-sizing:border-box!important; width:100%!important;
+ height:clamp(195px, 42vw, 430px)!important;
+ max-height:none!important; min-height:0!important;
+ object-fit:contain!important;object-position:center center!important;
+ aspect-ratio:auto!important;display:block!important;
+ background:#ede1cb!important;
+}
+@media (max-width:600px) {
+ #sheet #extRacePanel#extRacePanel img.ext-art {height:clamp(178px, 48vw, 290px)!important}
+}

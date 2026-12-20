@@ -1,0 +1,20 @@
+/* v42 persistent custom counters and defense catalog */
+#extResourcesPanel .v42-custom-resources{margin-top:16px;padding:14px;border:1px solid #aa8965;border-radius:10px;background:#fbf2e1;overflow:visible;max-height:none;min-width:0}
+#extResourcesPanel .v42-custom-resources h3{margin:0 0 5px}
+#extResourcesPanel .v42-custom-row{background:#fffaf1;overflow:visible;min-width:0}
+#extResourcesPanel .v42-custom-row .v42-resource-name{min-width:110px;flex:1;overflow-wrap:anywhere}
+#extResourcesPanel .v42-custom-row .v42-resource-name small{display:block;color:#6b5946}
+#extResourcesPanel .v42-resource-add{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,145px) auto;gap:10px;align-items:end;margin-top:12px;min-width:0}
+#extResourcesPanel .v42-resource-add label{display:block;margin:0;font-weight:650;color:#4d3928}
+#extResourcesPanel .v42-resource-add input{display:block;margin-top:5px;min-width:0;width:100%}
+#extResourcesPanel .v42-resource-add button{min-height:40px;white-space:nowrap}
+#extResourcesPanel .ext-controls{min-width:0;flex-wrap:wrap}
+#extResourcesPanel button:disabled{opacity:.4;cursor:not-allowed}
+.v42-defense{border:1px solid #b7a17e;border-radius:10px;margin:16px 0;padding:15px;background:#fff6e5;color:#33261c}
+.v42-defense h3{margin:0 0 8px}.v42-defense h4{margin:0 0 10px;color:#653d21}
+.v42-defense-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:12px}
+.v42-defense-section{border:1px solid #d0b998;border-radius:8px;padding:10px;background:#fcf6ea}
+.v42-defense-entry{padding:9px 10px;border-top:1px solid #dac6aa;line-height:1.45;overflow-wrap:anywhere}
+.v42-defense-entry b{display:block;font-weight:750;color:#49301e}.v42-defense-entry small{display:block;color:#715742;margin:2px 0 4px}.v42-defense-entry div{font-size:.88em}
+.v42-defense>label{display:block;margin:8px 0;max-width:420px}.v42-defense>label select{margin-top:4px}
+@media(max-width:650px){#extResourcesPanel .v42-resource-add{grid-template-columns:1fr}#extResourcesPanel .v42-resource-add button{width:100%}#extResourcesPanel .v42-custom-row .ext-controls{width:100%;justify-content:flex-start}.v42-defense{padding:10px}}

@@ -1,0 +1,6 @@
+
+/* Isolate effect card typography from the mutable attack list's table/form styles. */
+.ef-panel,.ef-panel *:not(svg),.mi-item,.mi-item .mi-effect-list,.mi-item .mi-effect-list * {font-family:Georgia,'Times New Roman',serif;}
+.mi-weapon-table tbody tr td {vertical-align:top;overflow-wrap:anywhere;}
+.mi-weapon-table .mi-bonus-row td {font-family:Georgia,'Times New Roman',serif;line-height:1.55;}
+.v31-unarmed-explanation {border:1px solid #ac8b61;background:#fff5e3;padding:10px;border-radius:8px;margin:9px 0;color:#4b3324;font-family:Georgia,'Times New Roman',serif;}

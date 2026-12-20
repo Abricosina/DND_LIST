@@ -1,0 +1,1 @@
+window.__v19HadSavedSheet=(function(){try{return !!localStorage.getItem('dnd5e2014-dungeon-single-v1')}catch(e){return true}})();

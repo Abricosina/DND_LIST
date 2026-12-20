@@ -1,0 +1,12 @@
+
+#miAttackTable .v59-size-field{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px;font-weight:600}
+#miAttackTable .v59-size-field select{max-width:290px;padding:7px 10px;border-radius:6px;border:1px solid #968068;background:var(--panel, #263044);color:inherit}
+#miAttackTable .v59-bonus{font-variant-numeric:tabular-nums;display:inline-block;margin-right:8px}
+#miAttackTable .v59-roll-badge{display:inline-block;vertical-align:middle;border-radius:5px;border:1px solid transparent;padding:4px 8px;line-height:1.2;font-size:12px;font-weight:800;white-space:nowrap;letter-spacing:.1px}
+#miAttackTable .v59-roll-badge.v59-dis{color:#fff3f2;background:#a31e2b;border-color:#ff7f8a}
+#miAttackTable .v59-roll-badge.v59-adv{color:#ffffff;background:#176f48;border-color:#68dca4}
+#miAttackTable .v59-roll-badge.v59-blocked{color:#fff;background:#9c2531;border-color:#ff7a7a}
+#miAttackTable .v59-roll-badge.v59-normal{color:#eaf1fa;background:#3c4c62;border-color:#8090a9}
+#miAttackTable .v59-roll-reason{font-size:12px;line-height:1.45;display:block;margin-top:5px;max-width:420px;white-space:normal;overflow-wrap:anywhere}
+#miAttackTable button.v59-weapon-delete{background:#e11b22!important;color:#ffffff!important;border:2px solid #ff7278!important;border-radius:6px!important;font-weight:900!important;font-size:19px!important;line-height:1!important;min-width:34px!important;min-height:32px!important;padding:4px 8px!important;box-shadow:0 0 0 1px rgba(100,0,0,.2)}
+#miAttackTable button.v59-weapon-delete:hover,#miAttackTable button.v59-weapon-delete:focus-visible{background:#b80012!important;border-color:#ffe0e0!important;outline:2px solid #ff9999;outline-offset:1px}

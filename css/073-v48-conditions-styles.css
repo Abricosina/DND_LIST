@@ -1,0 +1,15 @@
+
+#extConditionsPanel .v48-conditions,#extConditionsPanel .v48-rules{margin:13px 0;padding:13px;border:1px solid #c0a481;border-radius:9px;background:#fff7e9;color:#33261c}
+#extConditionsPanel .v48-conditions h3,#extConditionsPanel .v48-rules h3{margin:0 0 8px;color:#654326}
+#extConditionsPanel .v48-field{display:block;color:#493625;font-size:13px;font-weight:600}
+#extConditionsPanel .v48-field select{display:block;width:100%;max-width:100%;margin-top:5px;min-height:42px;background:#fffdf5;color:#32271b;border:1px solid #9b8060}
+#extConditionsPanel .v48-flags{display:grid;gap:7px;margin-top:10px}
+#extConditionsPanel .v48-option{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.4;color:#392b20}
+#extConditionsPanel .v48-option input{width:17px;flex:0 0 17px;margin-top:3px}
+#extConditionsPanel .v48-immune{opacity:.9}
+#extConditionsPanel .v48-lock{font-size:11px;display:inline-block;overflow-wrap:anywhere;color:#174c37;background:#e2eddf;border-radius:6px;padding:3px 6px}
+#extConditionsPanel .v48-immune-note,#extExhaustPanel .v48-death{padding:11px;background:#f4e2d6;border:1px solid #a95f48;border-radius:8px;color:#5b261b;margin:9px 0}
+#extConditionsPanel .v48-immune-note small{display:block;margin-top:5px}
+#extConditionsPanel .v48-rules p{margin:7px 0;line-height:1.5}
+#extConditionsPanel .v48-rules small{display:block;margin-top:9px;color:#6c5742}
+@media(max-width:600px){#extConditionsPanel .v48-conditions,#extConditionsPanel .v48-rules{padding:10px}}

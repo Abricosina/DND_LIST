@@ -1,0 +1,13 @@
+
+/* v40: race bonuses / shifter illustration alignment */
+.v40-race{background:#fff5e4;color:#30251b;border:1px solid #b69b75;padding:12px;border-radius:9px;margin:12px 0}
+.v40-race>label{display:block;font-weight:700;color:#4b3427;margin:8px 0}
+.v40-race select{display:block;width:100%;min-height:40px;margin-top:5px;background:#fffaf0;color:#34271d}
+.v40-race .v40-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:13px 0}
+.v40-race .v40-grid label{color:#453126;font-weight:600}
+.v40-race .v40-grid select:disabled{opacity:.75;background:#eadcc5}
+#extRacePanel .v40-shifter-arts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;align-items:start;justify-items:center;gap:12px}
+#extRacePanel .v40-shifter-arts>div{width:100%;min-width:0;overflow:hidden;text-align:center}
+#extRacePanel .v40-shifter-arts img.v40-shifter-art{display:block;position:static!important;transform:none!important;max-width:100%!important;width:100%!important;height:auto!important;aspect-ratio:3/4!important;max-height:420px!important;object-fit:contain!important;object-position:50% 50%!important;margin:0 auto!important;padding:0!important}
+@media(max-width:600px){#extRacePanel .v40-shifter-arts{gap:6px}#extRacePanel .v40-shifter-arts img.v40-shifter-art{max-height:330px!important}}
+

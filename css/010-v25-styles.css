@@ -1,0 +1,13 @@
+
+.v25-asi,.v25-option-row,.v25-weapon-actions{border:1px solid #aa8155;border-radius:12px;padding:14px;margin:12px 0;background:rgba(251,241,213,.62);color:#322217}
+.v25-flex{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:10px 0}.v25-flex label,.v25-weapon-actions label{flex:1;min-width:170px;display:grid;gap:5px;font-weight:600}.v25-asi select,.v25-weapon-actions select{width:100%;min-height:40px}
+.v25-option-row{display:flex;align-items:center;justify-content:space-between;gap:12px}.v25-option-row small{display:block;color:#64503a;margin-top:5px}.v25-option-row button{white-space:nowrap}
+.v25-cover{position:fixed;inset:0;z-index:99997;background:rgba(23,16,11,.77);display:flex;align-items:center;justify-content:center;padding:12px}
+.v25-choice-dialog{background:#f4e3bf;color:#2d1f15;border:3px double #855a33;border-radius:14px;box-shadow:0 12px 50px #100a07;max-width:760px;width:100%;max-height:92dvh;display:flex;flex-direction:column;overflow:hidden}
+.v25-dialog-head,.v25-dialog-footer{padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#e8cda2}
+.v25-dialog-head h2{color:#422b1c;margin:0;font-size:1.28rem}.v25-choice-dialog>p{margin:12px 18px;color:#4d3924}
+.v25-choice-scroll{padding:10px 18px 22px;overflow-y:auto;min-height:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px}
+.v25-choice-item{display:flex;gap:12px;align-items:flex-start;background:#fff8e9;border:1px solid #ab8862;border-radius:10px;padding:14px;cursor:pointer;color:#342314}
+.v25-choice-item strong,.v25-choice-item small{display:block}.v25-choice-item small{margin-top:7px;line-height:1.4;color:#665038}.v25-choice-item input{width:19px;height:19px;flex-shrink:0;accent-color:#7c452c}.v25-choice-item.v25-selected{border:2px solid #7f522a;background:#f4dbab}.v25-unavailable{opacity:.52}
+.v25-dialog-footer button:disabled{opacity:.45}.v25-weapon-actions h3{margin:0 0 9px;color:#482b1b}
+@media(max-width:600px){.v25-option-row{align-items:stretch;flex-direction:column}.v25-choice-dialog{max-height:96dvh}.v25-dialog-head,.v25-dialog-footer{padding:10px}.v25-choice-scroll{padding:8px;display:block}.v25-choice-item{margin:8px 0}}

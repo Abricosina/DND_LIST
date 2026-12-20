@@ -1,0 +1,8 @@
+
+.v36-prof-control{padding:9px 10px;border:1px solid #b89d75;border-radius:8px;background:#f8eedc;font-family:Georgia,"Times New Roman",serif;color:#493520}
+.v36-prof-control select{margin-top:5px;width:100%;font-family:inherit}
+.v36-offhand-action{margin:5px 2px;padding:5px 8px;font:12px Georgia,"Times New Roman",serif;border:1px solid #b89770;border-radius:5px;background:#efe1c8;color:#493520}
+.v36-table-row{margin-top:9px;padding:10px;border:1px solid #c5aa81;border-radius:8px;background:#fcf4e4;font-family:Georgia,"Times New Roman",serif}
+.v36-table-row summary{cursor:pointer;font-weight:bold}
+.v36-table-row select{font:inherit;max-width:100%;width:100%;margin-top:6px}
+.v36-result{padding:10px;margin-top:8px;background:#f4e7d0;border-radius:6px;line-height:1.55;white-space:normal}

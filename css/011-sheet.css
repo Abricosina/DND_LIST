@@ -1,0 +1,14 @@
+
+/* v29: keyboard-accessible expandable class ability cards. */
+#sheet details.v29-ability{margin:7px 0;border:1px solid #b8a183;border-radius:9px;background:#fffaf0;color:#30251d;overflow:hidden}
+#sheet details.v29-ability[open]{border-color:#946d3e;box-shadow:0 1px 5px #6543211c}
+#sheet summary.v29-ability-summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;cursor:pointer;padding:11px 14px;line-height:1.35;list-style:none}
+#sheet summary.v29-ability-summary::-webkit-details-marker{display:none}
+#sheet summary.v29-ability-summary:after{content:'▾';color:#814c2e;margin-left:8px}
+#sheet details[open]>summary.v29-ability-summary:after{content:'▴'}
+#sheet summary.v29-ability-summary strong{flex:1;min-width:110px;color:#34251c}
+#sheet summary.v29-ability-summary small{color:#795b42;font-size:12px}
+#sheet summary.v29-ability-summary:hover{background:#f4e9d3}
+#sheet summary.v29-ability-summary:focus-visible{outline:3px solid #a97543;outline-offset:-3px}
+#sheet .v29-ability-body{border-top:1px solid #d7c6a7;padding:12px 14px;white-space:pre-line;line-height:1.55;color:#382c22}
+@media(max-width:600px){#sheet summary.v29-ability-summary{padding:12px 10px}#sheet .v29-ability-body{padding:12px 10px}}

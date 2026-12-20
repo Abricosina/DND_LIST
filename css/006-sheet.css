@@ -1,0 +1,22 @@
+
+/* v19 — consistent parchment controls and mobile fixes */
+#sheet .v19-start-panel,#sheet .v19-hits,#sheet .v19-classlevels {border-color:#aa8459;}
+#sheet .v19-start-panel select,#sheet .v19-start-panel button,#sheet .v19-hits button,#sheet .v19-classlevels button {border:1px solid #9f805c;color:#362716;background:#f9eed9;border-radius:7px;padding:8px 12px;}
+#sheet .v19-classlevels .v19-levelrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid #c6b08c}
+#sheet .v19-classlevels button {font-weight:700}
+#sheet .v19-feat-start select,#sheet .v19-feat-start input,#sheet .v19-choices select{background:#fbf1dd;color:#38291e;border:1px solid #b4966c;border-radius:8px;padding:9px;max-width:100%;}
+#sheet .v19-feat-start,#sheet .v19-choices {border:1px solid #c6ae88;border-radius:9px;background:#f7eddc;padding:12px;}
+#sheet .v19-armor-table{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:9px 0;}
+#sheet .v19-armor-table>span{background:#efe0c6;border:1px solid #c8ad81;border-radius:7px;padding:8px;color:#34281f}
+#sheet .v19-weapon-prof {display:inline-flex;gap:8px;align-items:center}
+#sheet .v19-weapon-prof button{font-weight:700;text-decoration:underline;color:#754322;background:#f4dfc1;border:1px solid #aa8856;padding:4px 9px}
+.ef-dialog .ef-high-contrast, .ef-panel .ef-high-contrast, #sheet button.ef-high-contrast {background:#fff1e4!important;color:#8c1d18!important;border:2px solid #a73e32!important;font-weight:800!important;text-shadow:none!important;}
+.ef-dialog .ef-high-contrast:hover,.ef-panel .ef-high-contrast:hover{background:#f4cfbc!important;color:#72110c!important}
+.ef-dialog .ef-presettitle {background:#f4e3cb;border:1px solid #b99b72;padding:12px;border-radius:7px;color:#342719}
+.ef-dialog .ef-presettitle small{display:block;margin-top:5px}
+#sheet #extRacePanel .v19-racechoose {display:flex;flex-direction:column;gap:7px;margin:14px 0;max-width:600px}
+#sheet #extRacePanel .v19-racechoose select {background:#fff6e7;color:#3b2617;border:1px solid #b89a70;padding:10px;border-radius:8px}
+#sheet #extRacePanel .ext-arts img {max-height:420px;object-fit:cover}
+#sheet .ef-group-entry small,#sheet .ef-group-entry .ef-group-detail{overflow-wrap:anywhere}
+#sheet .v19-hit-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:6px 2px}
+@media(max-width:550px){#sheet .v19-levelrow{align-items:stretch!important}#sheet .v19-armor-table{grid-template-columns:1fr}#sheet .ef-group-actions{display:flex;flex-wrap:wrap}}

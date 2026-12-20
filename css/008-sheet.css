@@ -1,0 +1,8 @@
+
+.v21-weapons,.v21-dicerest{margin:12px 0;padding:13px;border:1px solid #aa8459;border-radius:10px;background:rgba(255,244,218,.12)}
+.v21-row{display:flex;flex-wrap:wrap;gap:9px;align-items:end;margin:8px 0}
+.v21-row select{min-width:220px;flex:1}.v21-row button{min-height:39px}
+.v21-deathbar{display:flex;flex-wrap:wrap;gap:18px;padding:12px;border:1px solid #aa8459;border-radius:9px;margin:12px 0}
+.v21-deathbar span{white-space:nowrap}.v21-row label{flex:1;min-width:140px}
+.v21-row button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:520px){.v21-row{flex-direction:column;align-items:stretch}.v21-row select,.v21-row button,.v21-row label{width:100%;min-width:0}}

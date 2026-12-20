@@ -1,0 +1,5 @@
+#sheet #extRacePanel .v54-artpair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+#sheet #extRacePanel .v54-artpair figure{margin:0;min-width:0}
+#sheet #extRacePanel .v54-artpair figcaption{text-align:center;font-size:12px;padding:4px}
+#sheet #extRacePanel .v54-artpair img.ext-art{width:100%;height:auto!important;max-height:430px;object-fit:contain!important;object-position:center center!important;display:block;background:#ede1cb;border:1px solid #bba78a;border-radius:8px;cursor:zoom-in}
+@media(max-width:600px){#sheet #extRacePanel .v54-artpair{gap:6px}#sheet #extRacePanel .v54-artpair img.ext-art{max-height:330px}}

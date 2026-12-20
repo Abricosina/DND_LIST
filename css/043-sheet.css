@@ -1,0 +1,11 @@
+
+/* v26: a single, state-driven ASI / feat editor within the level reward */
+.v26-asi-choice{margin:12px 0 4px;padding:14px;border:1px solid #a78c67;border-radius:12px;background:rgba(245,231,200,.65);color:inherit}
+.v26-asi-choice .v26-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.v26-asi-choice label{display:block;font-weight:600;margin:0}
+.v26-asi-choice select{display:block;width:100%;margin-top:5px;max-width:100%;color:#302418;background:#fff8e9;border:1px solid #9e8262;border-radius:7px;padding:8px}
+.v26-asi-choice .v26-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.v26-asi-choice .v26-description{font-size:.88rem;opacity:.85;margin:7px 0}
+.v26-asi-choice .v26-result{font-weight:650;color:#513e2e}
+.v26-asi-choice .v26-warning{color:#8a382e;font-weight:600}
+@media(max-width:540px){.v26-asi-choice{padding:10px}.v26-asi-choice .v26-fields{grid-template-columns:1fr}}
